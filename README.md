@@ -2,6 +2,10 @@
 
 An end-to-end analysis of 1,095 IPL matches. It covers data cleaning, team clustering, association rules, a venue recommender, trend analysis and toss strategy. The match-prediction part includes a **leakage audit that overturns the original result.**
 
+**Walk-through:** a short captioned tour of this case study ([full video](assets/walkthrough.mp4)).
+
+![Walk-through](assets/walkthrough.gif)
+
 ## The headline: a leakage audit
 My first match-outcome model scored **ROC-AUC 0.83**, and logistic regression beat every ensemble. The top feature was each team's win rate at the venue. I had computed it over *all* matches, including the match being predicted, and then evaluated on a random split.
 
